@@ -1,6 +1,6 @@
-**RedGiving ** to import VirginMoney, JustGiving and MuchLoved donations.
+**RedGiving **to import VirginMoney, JustGiving and MuchLoved donations.
 
-**RollupHelper ** to provide sub totals for the "top" Account and each sub Account that relates to a particular fundraising page (created by RedGiving).
+**RollupHelper **to provide sub totals for the "top" Account and each sub Account that relates to a particular fundraising page (created by RedGiving).
 
 Fields and forumla:
 Raised - Standard Rollup of Opportunity totals
