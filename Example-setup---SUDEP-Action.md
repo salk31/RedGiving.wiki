@@ -12,3 +12,9 @@ Fields and forumla:
 **DupeCatcher** (free) catches duplicates created via normal UI, RedGiving or any other source.
 As of Nov 2014 just testing with matching via Contact email address.
 
+**MailChimp** (free integration but paid MailChimp account) sending mail shots.
+* Create a single list in MailChimp with a very generic name e.g. "Salesforce Contacts"
+* In SF create a MC Query to return all your Contacts (not query criteria)
+* Don't bother with MC Query and segments - the criteria are not documented, you can't remove contacts from a segment and you can't clone a query to fix/test.
+* Use the SF report tool to generate a list of emails for the segment and copy/paste them into a static segment in MC.
+
